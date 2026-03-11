@@ -1,0 +1,73 @@
+/* Efek scroll mulus saat menu navigasi diklik */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Pengaturan Dasar */
+body {
+  background-color: #000000; 
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+/* Hero Section (Menu Awal) - Full 100vh dengan pattern icon tech/marketing */
+.hero-section {
+  min-height: 100vh;
+  background-color: #0d0d0d; /* Kembali ke warna hitam gelap */
+  
+  /* Efek Pattern: Ikon koding (</>, {}) dan grafik (bar chart, network) transparan 4% */
+  background-image: url("data:image/svg+xml,%3Csvg width='200' height='200' xmlns='http://www.w3.org/2000/svg' fill='%23ffffff' fill-opacity='0.04'%3E%3Ctext x='20' y='40' font-family='monospace' font-size='24'%3E%26lt%3B/%26gt%3B%3C/text%3E%3Ctext x='140' y='180' font-family='monospace' font-size='24'%3E%7B %7D%3C/text%3E%3Crect x='130' y='40' width='8' height='40' rx='2'/%3E%3Crect x='145' y='20' width='8' height='60' rx='2'/%3E%3Crect x='160' y='60' width='8' height='20' rx='2'/%3E%3Ccircle cx='40' cy='140' r='4'/%3E%3Ccircle cx='80' cy='120' r='4'/%3E%3Ccircle cx='60' cy='170' r='4'/%3E%3Cpath d='M40,140 L80,120 L60,170 Z' stroke='%23ffffff' stroke-width='1' fill='none' stroke-opacity='0.04'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+  background-position: center;
+}
+
+/* About Section - Full 100vh dengan background putih dan pola doodle SVG */
+#about {
+  min-height: 100vh; 
+  background-color: #ffffff; 
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='150' viewBox='0 0 100 100'%3E%3Cpath d='M10,10 C20,20 30,5 40,15 S50,30 60,20 S70,10 80,25 S90,40 100,30 M10,90 C20,80 30,95 40,85 S50,70 60,80 S70,90 80,75 S90,60 100,70' stroke='%23e9ecef' stroke-width='0.5' fill='none'/%3E%3C/svg%3E");
+  background-repeat: repeat; 
+  background-position: center;
+  box-shadow: inset 0 20px 20px -20px rgba(0,0,0,0.1);
+  color: #212529; /* Teks abu-abu gelap agar kontras dengan putih */
+}
+
+/* Warna merah khusus untuk aksen teks */
+.text-custom-red {
+  color: #e63946; 
+}
+
+/* Desain tombol merah */
+.btn-custom-red {
+  background-color: #e63946;
+  color: white;
+  border: none;
+  border-radius: 8px;
+}
+
+/* Efek saat tombol disentuh mouse */
+.btn-custom-red:hover {
+  background-color: #c1121f;
+  color: white;
+}
+
+/* Garis custom untuk judul 'About me' */
+.custom-line {
+  width: 60px;
+  height: 2px;
+  background-color: #212529;
+  display: inline-block;
+  margin: 0 15px;
+  vertical-align: middle;
+}
+
+/* Class untuk efek transisi navbar */
+.transition-nav {
+  transition: all 0.3s ease-in-out;
+}
+
+/* Class navbar saat layar di-scroll ke bawah */
+.navbar-scrolled {
+  background-color: #e63946 !important;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}

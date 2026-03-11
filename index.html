@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mohammad Brilliant - Personal Profile</title>
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-transparent fixed-top pt-3 pb-3 transition-nav">
+    <div class="container">
+      <a class="navbar-brand fw-bold fs-4" href="#home">Brilliant <span class="text-custom-red" id="brand-text">Profile</span></a>
+      
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav gap-3 fw-semibold">
+          <li class="nav-item"><a class="nav-link text-white" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section id="home" class="hero-section d-flex align-items-center">
+    <div class="container">
+      <div class="row align-items-center mt-5">
+        <div class="col-md-7">
+          <p class="fs-4 mb-2">Hello, my name is</p>
+          <h1 class="display-3 fw-bold mb-1">Mohammad Brilliant</h1>
+          <h2 class="display-5 fw-bold mb-4">Expert in <span class="text-custom-red">Programming & Marketing Support</span></h2>
+          <a href="https://wa.me/6281234567890" target="_blank" class="btn btn-custom-red btn-lg px-4 py-2 mt-2">
+            WhatsApp me
+          </a>
+        </div>
+        <div class="col-md-5 text-center mt-5 mt-md-0">
+          <img src="Foto/FOTO FORMAL 2025 kaos.png" alt="Foto Mohammad Brilliant" class="img-fluid" style="max-height: 500px;">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="d-flex align-items-center py-5">
+    <div class="container py-5">
+      
+      <div class="text-center mb-5 mt-5">
+        <h2 class="display-5 fw-bold mb-0">About me</h2>
+        <div class="mt-2">
+          <span class="custom-line"></span>
+          <span class="text-custom-red fw-bold">who i am</span>
+          <span class="custom-line"></span>
+        </div>
+      </div>
+
+      <div class="row align-items-center">
+        <div class="col-md-5 mb-4 mb-md-0 text-center">
+          <img src="Foto/FOTO FORMAL 2025 kaos.png" alt="Mohammad Brilliant" class="img-fluid rounded shadow-sm" style="max-height: 400px;">
+        </div>
+        
+        <div class="col-md-7 px-md-4">
+          <h3 class="fw-bold mb-3">I'm Mohammad Brilliant and I'm a <span class="text-custom-red">Programmer & Marketing Support</span></h3>
+          <p class="text-secondary lh-lg mb-3">
+            Assalamu'alaikum Wr.Wb. Perkenalkan, saya Mohammad Brilliant. Saya memiliki fokus dan keahlian mendalam di dunia digital, khususnya pada bidang <strong>Programming</strong> dan <strong>Marketing Support</strong>. Ketertarikan saya memadukan logika kode dengan strategi pemasaran membuat saya selalu antusias dalam menciptakan solusi teknologi yang tidak hanya berfungsi dengan baik, tapi juga memiliki nilai jual dan tepat sasaran di pasar.
+          </p>
+          <p class="text-secondary lh-lg mb-4">
+            Selain mengembangkan program dan website, saya terbiasa memberikan dukungan teknis dan strategis untuk memastikan sebuah produk digital dapat menjangkau audiens secara efektif. Saya senang berkolaborasi, bertukar ide, dan menjalin relasi baru. Jangan ragu untuk menyapa dan berdiskusi!
+          </p>
+          <a href="#" class="btn btn-custom-red btn-lg px-4">Download CV</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="hero-section py-5"><div class="container"><h2 class="text-center mt-5">Services Section</h2></div></section>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  
+  <script>
+    window.addEventListener('scroll', function() {
+      const navbar = document.querySelector('.navbar');
+      const brandText = document.getElementById('brand-text');
+      
+      if (window.scrollY > 50) {
+        // Saat di-scroll ke bawah (background merah)
+        navbar.classList.add('navbar-scrolled');
+        navbar.classList.remove('bg-transparent', 'pt-4');
+        brandText.classList.replace('text-custom-red', 'text-white'); 
+      } else {
+        // Saat di paling atas (background transparan)
+        navbar.classList.remove('navbar-scrolled');
+        navbar.classList.add('bg-transparent', 'pt-4');
+        brandText.classList.replace('text-white', 'text-custom-red'); 
+      }
+    });
+  </script>
+</body>
+</html>
